@@ -1,0 +1,39 @@
+{
+  "version": "0.6.3",
+  "date": "2026-12-17",
+  "notes": "L'écran Appareils s'appelle maintenant Paramètres, et la version de Régie s'affiche tout en bas.",
+  "mac-arm64": {
+    "full": {
+      "version": "0.6.0",
+      "url": "https://github.com/8vf8sk592b-droid/R-gie/releases/download/v0.6.0/Regie-0.6.0-Mac-AppleSilicon.zip",
+      "sha256": "8bd0094883724fa866b920e055da97ca6f088819d3db4024f3cd0c34b2ca21dd",
+      "size": 181581139
+    }
+  },
+  "mac-x64": {
+    "full": {
+      "version": "0.6.0",
+      "url": "https://github.com/8vf8sk592b-droid/R-gie/releases/download/v0.6.0/Regie-0.6.0-Mac-Intel.zip",
+      "sha256": "29fcf35fe110b0d97ead2a30f8ea6cd44280fe5847d71f17cfdbb45d0cff841a",
+      "size": 187554013
+    }
+  },
+  "win-x64": {
+    "full": {
+      "version": "0.6.0",
+      "url": "https://github.com/8vf8sk592b-droid/R-gie/releases/download/v0.6.0/Regie-0.6.0-Windows-x64.zip",
+      "sha256": "16c499d98b0a54c771ba8e20fe2ecebcead0e35f0de93755ccd185d381d6d062",
+      "size": 198174108
+    }
+  },
+  "patch": {
+    "from": [
+      "0.6.0",
+      "0.6.1",
+      "0.6.2"
+    ],
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/R-gie/main/maj/Regie-0.6.3-patch.zip",
+    "sha256": "750e762e36e56760f9c8e5566b20fe06472daa809ea20af2f409c93fce5ce95d",
+    "size": 313218
+  }
+}

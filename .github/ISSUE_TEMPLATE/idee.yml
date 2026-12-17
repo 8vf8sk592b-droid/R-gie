@@ -1,0 +1,12 @@
+name: Idée de fonction
+description: Quelque chose qui manque à Régie
+title: "[Idée] "
+labels: ["idée"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ton idée
+      description: Ce que tu voudrais pouvoir faire, et dans quelle situation (balance, spectacle, préparation…).
+    validations:
+      required: true

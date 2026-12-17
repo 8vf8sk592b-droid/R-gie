@@ -1,0 +1,37 @@
+name: Retour de test
+description: Un problème, quelque chose qui coince, ou ce qui marche bien
+title: "[Retour] "
+labels: ["retour"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version de Régie
+      description: Menu Régie › À propos de Régie
+      placeholder: "0.6.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: ordi
+    attributes:
+      label: Ordinateur
+      options: ["Mac puce Apple", "Mac Intel", "PC Windows", "Je ne sais pas"]
+    validations:
+      required: true
+  - type: input
+    id: materiel
+    attributes:
+      label: Matériel utilisé
+      placeholder: "Console Yamaha DM7, iPad Air, QLab 5…"
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Ce qui s'est passé
+      description: Ce que tu faisais, ce qui s'est passé, ce que tu attendais. Une capture d'écran aide beaucoup (glisse-la ici).
+    validations:
+      required: true
+  - type: dropdown
+    id: gravite
+    attributes:
+      label: Gêne
+      options: ["Bloquant (impossible de continuer)", "Gênant", "Petit détail", "Ce n'est pas un problème : une idée ou un compliment"]
