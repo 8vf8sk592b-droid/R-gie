@@ -6,8 +6,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: Version de Régie
-      description: Menu Régie › À propos de Régie
+      label: Version de Showdesk
+      description: Menu Showdesk › À propos de Showdesk
       placeholder: "0.6.0"
     validations:
       required: true
