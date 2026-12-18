@@ -1,8 +1,20 @@
-# Régie
+# Régie · bêta publique
 
 **Toute la régie son dans une seule appli** : préparation du patch et des consoles, pilotage du spectacle depuis un iPad, musique d'entracte, QLab, Smaart, HF, OSC…
 
-> 🎛️ **Je cherche des testeurs !** Régie est en cours de développement. Si tu es technicien·ne son (ou lumière, ou régie générale) et que tu veux l'essayer en vrai, en répétition ou en concert, télécharge-la et dis-moi ce qui marche, ce qui coince et ce qui manque. Chaque retour compte.
+> 🎛️ **La bêta publique est ouverte !** Régie est gratuite pendant la bêta. Tu es technicien·ne son, lumière ou régisseur·se ? Télécharge-la, essaie-la en répétition ou en concert, et dis-moi ce qui marche, ce qui coince et ce qui manque. Chaque retour fait avancer l'appli.
+
+## Ce que fait Régie
+
+- **Préparation** : patch commun façon tableur (micros, pieds, entrées/sorties), import des fiches techniques, impression par groupe, envoi des voies vers la console (Yamaha DM7, Behringer Wing, Allen & Heath dLive…).
+- **Spectacle** : une page sur iPad avec QLab, la musique (Musique ou Spotify), Smaart, les micros HF, des boutons OSC, un minuteur de show.
+- **Outils** : calcul délai / distance / fréquence, sauvegarde complète sur clé USB (Cmd+S).
+
+## C'est une bêta
+
+- Certaines fonctions n'ont pas encore été essayées sur tout le matériel : **teste en répétition avant de t'en servir en spectacle.**
+- L'appli n'est pas signée par Apple ni par Microsoft (développeur indépendant) : ton ordinateur te demandera une confirmation au premier lancement (voir Installer).
+- Les mises à jour arrivent souvent. Régie les cherche **uniquement à son ouverture**, jamais pendant un spectacle.
 
 ## Télécharger
 
@@ -16,7 +28,7 @@ Les versions sont dans **[Releases](../../releases)** :
 
 L'iPad n'a rien à installer : il se lie à l'ordinateur par un QR code (menu **Régie › Lier un iPad**), puis **Partager › Sur l'écran d'accueil** dans Safari.
 
-**Mises à jour automatiques** : une fois installée, Régie vérifie à chaque lancement s'il existe une nouvelle version, la télécharge en arrière-plan et propose de redémarrer. Pendant un spectacle, choisis « À la fermeture de Régie » : rien ne change avant que tu quittes l'appli. Sans internet, Régie fonctionne normalement.
+**Mises à jour automatiques** : à son ouverture, Régie regarde s'il existe une nouvelle version, la télécharge et propose de redémarrer (ou de l'installer en quittant). Pendant qu'elle tourne, elle ne vérifie rien. Sans internet, elle fonctionne normalement.
 
 ## Installer
 
@@ -31,7 +43,7 @@ L'iPad n'a rien à installer : il se lie à l'ordinateur par un QR code (menu **
 2. Lance **Regie.exe**. Si Windows SmartScreen s'affiche : **Informations complémentaires › Exécuter quand même**.
 3. Autorise Régie sur les **réseaux privés** quand le pare-feu le demande.
 
-Tes réglages et tes données restent sur ton ordinateur (rien n'est envoyé en ligne). **Cmd+S** (Ctrl+S sur PC) enregistre à tout moment une sauvegarde complète `.regie`, par exemple sur une clé USB.
+Tes réglages et tes données restent sur ton ordinateur. Seule exception : à l'ouverture, Régie lit le numéro de la dernière version sur GitHub (voir [Confidentialité](CONDITIONS.md#confidentialité)). **Cmd+S** (Ctrl+S sur PC) enregistre à tout moment une sauvegarde complète `.regie`, par exemple sur une clé USB.
 
 ## Donner un retour
 
@@ -43,8 +55,8 @@ Le plus utile :
 - une capture d'écran si possible ;
 - la version de Régie (menu **Régie › À propos de Régie**).
 
-Les idées de fonctions sont aussi les bienvenues.
+Les idées de fonctions sont aussi les bienvenues, et les questions vont dans **[Discussions](../../discussions)**.
 
 ---
 
-Ce dépôt contient seulement les versions prêtes à installer. Le code source n'est pas public. Régie est gratuite pendant la phase de test. © Gabin.
+Ce dépôt contient seulement les versions prêtes à installer ; le code source n'est pas public. En téléchargeant Régie, tu acceptes les [conditions de la bêta](CONDITIONS.md). © Gabin.

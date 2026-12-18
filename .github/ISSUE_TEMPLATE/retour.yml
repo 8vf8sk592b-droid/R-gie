@@ -30,6 +30,13 @@ body:
       description: Ce que tu faisais, ce qui s'est passé, ce que tu attendais. Une capture d'écran aide beaucoup (glisse-la ici).
     validations:
       required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: Ce retour sera public. Je n'y ai mis ni mot de passe, ni adresse IP, ni information personnelle.
+          required: true
   - type: dropdown
     id: gravite
     attributes:
