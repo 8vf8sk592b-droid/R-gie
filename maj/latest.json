@@ -1,7 +1,7 @@
 {
-  "version": "0.6.3",
-  "date": "2026-12-17",
-  "notes": "L'écran Appareils s'appelle maintenant Paramètres, et la version de Régie s'affiche tout en bas.",
+  "version": "0.6.4",
+  "date": "2026-12-18",
+  "notes": "Régie s'appelle maintenant Showdesk : nouveau nom dans la fenêtre, les menus et sur l'iPad. Tes réglages et données sont gardés.",
   "mac-arm64": {
     "full": {
       "version": "0.6.0",
@@ -30,10 +30,11 @@
     "from": [
       "0.6.0",
       "0.6.1",
-      "0.6.2"
+      "0.6.2",
+      "0.6.3"
     ],
-    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/R-gie/main/maj/Regie-0.6.3-patch.zip",
-    "sha256": "750e762e36e56760f9c8e5566b20fe06472daa809ea20af2f409c93fce5ce95d",
-    "size": 313218
+    "url": "https://raw.githubusercontent.com/8vf8sk592b-droid/R-gie/main/maj/Showdesk-0.6.4-patch.zip",
+    "sha256": "1e1370b1dcbde01c35e122b581b5784c5e9e6ff9fa6f628e1b3e6fea746195a0",
+    "size": 348660
   }
 }
